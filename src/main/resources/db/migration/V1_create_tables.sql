@@ -146,3 +146,12 @@ CREATE TABLE IF NOT EXISTS schedule
     CONSTRAINT fk_lesson_slot_schedule FOREIGN KEY (lesson_slot_id) REFERENCES lesson_slots (id) ON DELETE CASCADE
 
 );
+
+CREATE INDEX idx_schedule_lesson_date ON schedule(lesson_date)
+CREATE INDEX idx_schedule_course_id ON schedule(course_id);
+CREATE INDEX idx_schedule_group_id ON schedule(group_id);
+CREATE INDEX idx_schedule_room_id ON schedule(room_id);
+CREATE INDEX idx_schedule_teacher_id ON schedule(teacher_id);
+CREATE INDEX idx_student_group ON students(group_id);
+CREATE INDEX idx_student_full_name ON students(first_name, last_name);
+CREATE INDEX idx_teacher_full_name ON teachers(first_name, last_name);
