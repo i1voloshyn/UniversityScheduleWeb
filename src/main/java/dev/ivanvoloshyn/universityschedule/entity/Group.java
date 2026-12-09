@@ -53,10 +53,10 @@ public class Group {
     @OneToMany(mappedBy = "group", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Schedule> schedules = new ArrayList<>();
 
-    private void setAcademicAdvisor(Teacher teacher){
+    public void setAcademicAdvisor(Teacher teacher) {
         this.academicAdvisor = teacher;
-        if(teacher!=null && teacher.getGroup() != this){
-            teacher.setGroup(this)
+        if (teacher!=null && teacher.getGroup()!=this) {
+            teacher.setGroup(this);
         }
     }
 
