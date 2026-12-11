@@ -32,10 +32,10 @@ public class Department {
     @EqualsAndHashCode.Include
     @Column(name = "id")
     private Long id;
-    @Column(name = "department_name", nullable = false, unique = true)
-    private String departmentName;
-    @Column(name = "department_description", nullable = false)
-    private String departmentDescription;
+    @Column(name = "name", nullable = false, unique = true)
+    private String name;
+    @Column(name = "description", nullable = false)
+    private String description;
 
     @OneToMany(mappedBy = "department")
     private Set<Group> groups;
