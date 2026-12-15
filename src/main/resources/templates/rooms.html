@@ -25,6 +25,9 @@
             <td th:text="${room.roomName}">Room Name</td>
             <td th:text="${room.roomDescription}">Description</td>
         </tr>
+        <tr th:if="${#lists.isEmpty(rooms)}">
+            <td colspan="4">No rooms found.</td>
+        </tr>
         </tbody>
     </table>
 

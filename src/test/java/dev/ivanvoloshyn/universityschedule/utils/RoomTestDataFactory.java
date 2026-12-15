@@ -28,8 +28,8 @@ public class RoomTestDataFactory {
     public static RoomViewDto createRandomRoomViewDto() {
         return RoomViewDto.builder()
                 .setRoomNumber(faker.number().numberBetween(2L, 45L))
-                .seName(faker.lorem().sentence(10))
-                .setDescription(faker.educator().course() + " Room")
+                .setRoomName(faker.lorem().sentence(10))
+                .setRoomDescription(faker.educator().course() + " Room")
                 .build();
     }
 }

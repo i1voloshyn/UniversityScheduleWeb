@@ -27,12 +27,12 @@ public record RoomViewDto(
             return this;
         }
 
-        public Builder seName(String roomName) {
+        public Builder setRoomName(String roomName) {
             this.roomName = roomName;
             return this;
         }
 
-        public Builder setDescription(String roomDescription) {
+        public Builder setRoomDescription(String roomDescription) {
             this.roomDescription = roomDescription;
             return this;
         }
