@@ -15,4 +15,18 @@ spring:
 
   flyway:
     enabled: true
-    locations: classpath:db/migration
+    locations:
+
+  thymeleaf:
+    prefix: classpath:/templates/
+    suffix: .html
+    mode: HTML
+    cache: false
+
+  mvc:
+    static-path-pattern: /
+
+  security:
+    user:
+      name: foo
+      password: bar

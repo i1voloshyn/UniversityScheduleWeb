@@ -1,0 +1,795 @@
+body  {
+  background-image: url('https://ipacs.knu.ua/pages/dop/328/img/d7d486c9-84d6-4ae4-ac19-0cd46ab99f87.jpg');
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+ }
+
+.site-header {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: gray;
+    min-width: 300px;
+    max-width: 600px;
+    width: 80%;
+    padding: 20px 30px;
+    font-size:  35px;
+    line-height: 1;
+    border-radius: 12px;
+    text-align: center;
+    z-index: 1000;
+
+}
+
+.sidebar {
+    position: fixed;
+    top: 150px;
+    left: 20px;
+    width: 200px;
+}
+
+.sidebar .nav-link {
+    display: block;
+    background: rgba(128,128,128,0.8);
+    color: white;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.sidebar .nav-header {
+    display: block;
+    background: rgba(128,128,128,0.8);
+    color: black;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.sidebar .nav-link:hover {
+  background: rgba(100,100,100,0.9);
+  color: #fff;
+}
+
+.container {
+    position: fixed;
+    width: 50%;
+    top: 150px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    text-align: center;
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 20px 0px;
+  }
+
+.btn-login, .btn-logout {
+  display: inline-block;
+  width: 100%;
+  background: none;
+  border: none;
+  outline: none;
+  padding: 0;
+  margin: 0;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
+
+.login-logout{
+    position: fixed;
+    top: 150px;
+    right: 30px;
+    width: 100px;
+    background: rgba(128,128,128,0.8);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.btn-student-courses{
+     position: fixed;
+     top: 250px;
+     right: 30px;
+     width: 100px;
+     background: rgba(128,128,128,0.8);
+     margin-bottom: 8px;
+     padding: 10px;
+     border-radius: 5px;
+     text-align: center;
+     display: inline-block;
+     border: none;
+     outline: none;
+     padding: 0;
+     margin: 0;
+     color: inherit;
+     font: inherit;
+     text-decoration: none;
+}
+
+
+.btn-student-schedule{
+     position: fixed;
+     top: 330px;
+     right: 30px;
+     width: 100px;
+     background: rgba(128,128,128,0.8);
+     margin-bottom: 8px;
+     padding: 10px;
+     border-radius: 5px;
+     text-align: center;
+     display: inline-block;
+     border: none;
+     outline: none;
+     padding: 0;
+     margin: 0;
+     color: inherit;
+     font: inherit;
+     text-decoration: none;
+}
+
+
+.login-logout:hover,
+.btn-student-courses:hover,
+.btn-student-schedule:hover{
+    background: rgba(100,100,100,0.9);
+    color: #fff;
+}
+
+
+.btn-secondary{
+position: fixed;
+    top: 250px;
+    right: 30px;
+    width: 100px;
+    background: rgba(128,128,128,0.8);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    font: inherit;
+}
+
+.btn-secondary:hover{
+ background: rgba(100,100,100,0.9);
+    color: #fff;
+}
+
+.btn-list-students{
+    position: fixed;
+    top: 250px;
+    right: 150px;
+    width: 100px;
+    background: rgba(128,128,128,0.8);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    font: inherit;
+}
+
+.edit-btn{
+    position: fixed;
+    top: 500px;
+    right: 30px;
+    width: 100px;
+    background: rgba(128,128,128,0.8);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    font: inherit;
+}
+.btn-edit-description{
+    position: fixed;
+    top: 550px;
+    right: 30px;
+    width: 100px;
+    background: rgba(128,128,128,0.8);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    font: inherit;
+}
+
+.edit-btn:hover,
+.btn-list-students:hover
+{
+     background: rgba(100,100,100,0.9);
+        color: #fff;
+}
+
+.assign-student-to-course-btn,
+.btn-add-student-to-group {
+    position: fixed;
+    top: 320px;
+    right: 30px;
+    width: 100px;
+    background: rgba(128,128,128,0.8);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    font: inherit;
+}
+
+.remove-student-from-course-btn,
+.btn-remove-student-from-group {
+    position: fixed;
+    top: 420px;
+    right: 30px;
+    width: 100px;
+    background: rgba(128,128,128,0.8);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    font: inherit;
+}
+
+.btn-update-teachers,
+.btn-change-advisor
+{
+    position: fixed;
+    top: 500px;
+    right: 150px;
+    width: 100px;
+    background: rgba(128,128,128,0.8);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    font: inherit;
+}
+
+.assign-student-to-course-btn:hover,
+.remove-student-from-course-btn:hover,
+.btn-update-teachers:hover,
+.btn-add-student-to-group:hover,
+.btn-remove-student-from-group:hover,
+.btn-change-advisor:hover,
+.btn-edit-description:hover
+{
+ background: rgba(100,100,100,0.9);
+        color: #fff;
+}
+
+.delete-course,
+.delete-group-btn,
+.delete-student {
+position: fixed;
+    top: 650px;
+    right: 30px;
+    width: 100px;
+}
+
+.index-page-btn,
+.btn-registration{
+    position: fixed;
+    top: 200px;
+    right: 30px;
+    width: 100px;
+    background: rgba(128,128,128,0.8);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    font: inherit;
+}
+
+.index-btn{
+    display: inline-block;
+    width: 100%;
+    background: none;
+    border: none;
+    outline: none;
+    padding: 0;
+    margin: 0;
+    color: inherit;
+    font: inherit;
+    text-decoration: none;
+}
+.index-page-btn:hover{
+    background: rgba(100,100,100,0.9);
+    color: #fff;
+}
+.my-page-btn,
+.btn-registration
+{
+    position: fixed;
+    top: 200px;
+    right: 30px;
+    width: 100px;
+    background: rgba(128,128,128,0.8);
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+
+.btn-home{
+    display: inline-block;
+    width: 100%;
+    background: none;
+    border: none;
+    outline: none;
+    padding: 0;
+    margin: 0;
+    color: inherit;
+    font: inherit;
+    text-decoration: none;
+}
+
+.my-page-btn:hover,
+.btn-registration:hover{
+    background: rgba(100,100,100,0.9);
+    color: #fff;
+}
+
+.login-form{
+    max-width: 400px;
+    margin: 150px auto;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+.login-form form > div {
+    margin-bottom: 15px;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"]{
+    width: 100%;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.login-form button {
+    padding: 10px;
+    font-size: 1rem;
+    background-color: rgba(128,128,128,0.8);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.login-form button:hover{
+    background: rgba(100,100,100,0.9);
+}
+
+.login-form .error {
+  color: #b00020;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+
+.crud-block {
+    display: flex;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.crud-action {
+  position: relative;
+}
+
+.btn-crud {
+  background: rgba(128,128,128,0.8);
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.btn-crud:hover {
+  background: rgba(100,100,100,0.9);
+}
+.crud-block {
+     position: absolute;
+      top: 20%;
+      left: 30%;
+}
+.crud-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: 150px;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.crud-action:hover .crud-menu {
+  display: block;
+}
+
+.crud-menu li {
+  border-bottom: 1px solid #eee;
+}
+
+.crud-menu li:last-child {
+  border-bottom: none;
+}
+
+.crud-menu a {
+  display: block;
+  padding: 8px 12px;
+  color: #333;
+  text-decoration: none;
+}
+
+.crud-menu a:hover {
+  background: #f5f5f5;
+}
+
+
+.history-table  {
+  margin: 15rem auto 0;
+  max-width: 60%;
+  overflow-x: auto;
+  font-family: Arial, sans-serif;
+}
+
+
+.history-table table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: white;
+}
+
+
+.history-table th {
+  background-color: #f0f0f0;
+  color: #333;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 2px solid #ddd;
+}
+
+
+.history-table td {
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+
+.history-table tbody tr:hover {
+  background-color: rgba(128,128,128,0.1);
+}
+
+
+.history-table .pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+
+.history-table .pagination a {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  background: rgba(128,128,128,0.8);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+
+.history-table .pagination a:hover {
+  background: rgba(100,100,100,0.9);
+}
+
+
+.history-table .pagination span {
+  font-weight: 500;
+}
+
+.schedule-table {
+  margin: 3rem auto;
+  max-width: 60%;
+  overflow-x: auto;
+  font-family: Arial, sans-serif;
+}
+
+.schedule-table table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+
+.schedule-table th {
+  background-color: #f0f0f0;
+  color: #333;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 2px solid #ddd;
+}
+
+.schedule-table td {
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+.schedule-table tbody tr:hover {
+  background-color: rgba(128, 128, 128, 0.1);
+}
+
+.schedule-table .pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.schedule-table .pagination a {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  background: rgba(128, 128, 128, 0.8);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+
+.schedule-table .pagination a:hover {
+  background: rgba(100, 100, 100, 0.9);
+}
+
+.schedule-table .pagination span {
+  font-weight: 500;
+}
+
+
+.create-student {
+    max-width: 400px;
+    margin: 150px auto;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+.create-student input[type="text"],
+.create-student input[type="password"],
+.create-student input[type="email"]{
+    width: 100%;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+
+}
+
+.create-student button {
+    padding: 10px;
+    margin-top: 30px;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    font-size: 1rem;
+    background-color: rgba(128,128,128,0.8);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.create-student button:hover{
+    background: rgba(100,100,100,0.9);
+}
+
+.list-groups{
+    margin-top: 20px;
+}
+
+.create-teacher,
+.create-room,
+.create-course,
+.create-group,
+.create-department,
+.create-schedule,
+.edit-course,
+.create-user,
+.assign-student,
+.edit-student,
+.registration-form,
+.create-schedule,
+.create-lesson-slot
+{
+    max-width: 400px;
+    margin: 150px auto;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+.create-teacher input[type="text"],
+.create-teacher input[type="password"],
+.create-room input[type="text"],
+.create-room input[type="number"],
+.create-course input[type="text"],
+.create-group input[type="text"],
+.create-department input[type="text"],
+.create-schedule input[type="date"],
+.create-schedule input[type="time"],
+.create-schedule input[type="number"],
+.edit-course input[type="number"],
+.edit-course input[type="text"],
+.create-user input[type="text"],
+.create-user input[type="password"],
+.assign-student input[type="number"],
+.edit-student input[type="text"],
+.edit-student input[type="number"],
+.registration-form input[type="text"],
+.registration-form input[type="password"],
+.create-schedule input[type="date"],
+.create-lesson-slot input[type="number"],
+.create-lesson-slot input[type="time"]
+{
+    width: 100%;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+
+}
+
+.create-teacher button,
+.create-room button,
+.create-course button,
+.create-group button,
+.create-department button,
+.create-schedule button,
+.edit-course button,
+.create-user button,
+.assign-student button,
+.edit-student button,
+.registration-form button,
+.create-lesson-slot button
+ {
+    padding: 10px;
+    margin-top: 30px;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    font-size: 1rem;
+    background-color: rgba(128,128,128,0.8);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.create-teacher button:hover,
+.create-room button:hover,
+.create-course button:hover,
+.create-group button:hover,
+.create-department button:hover,
+.create-schedule button:hover,
+.edit-course button:hover,
+.create-user button:hover,
+.assign-student button:hover,
+.registration-form button:hover
+{
+    background: rgba(100,100,100,0.9);
+}
+
+.list-departments,
+.list-courses,
+.list-group,
+.list-teachers,
+.list-rooms,
+.list-slots
+{
+    margin-top: 20px;
+}
+
+.list-teacher{
+    margin-top: 20px;
+}
+
+.container-course,
+.container-group,
+.container-student{
+
+position: fixed;
+    width: 50%;
+    top: 150px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    text-align: center;
+}
+
+.user-data{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: gray;
+    min-width: 200px;
+    max-width: 200px;
+    padding: 20px 30px;
+    font-size: 15px;
+    line-height: 1;
+    border-radius: 12px;
+    text-align: left;
+}
+.layout{
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 16px;
+}
+.filters {
+    position: sticky; top: 12px; }
+
+.row {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 10px;
+      }
+.actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+@media (max-width: 900px) {
+.layout {
+    grid-template-columns: 1fr;
+}
+.filters {
+    position: static;
+    }
+}
