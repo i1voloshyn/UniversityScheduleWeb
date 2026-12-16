@@ -33,9 +33,9 @@ public class Department {
     @Column(name = "id")
     private Long id;
     @Column(name = "name", nullable = false, unique = true)
-    private String name;
+    private String departmentName;
     @Column(name = "description", nullable = false)
-    private String description;
+    private String departmentDescription;
 
     @OneToMany(mappedBy = "department")
     private Set<Group> groups;
