@@ -6,6 +6,7 @@ import dev.ivanvoloshyn.universityschedule.entity.Department;
 import dev.ivanvoloshyn.universityschedule.mapper.DepartmentMapper;
 import dev.ivanvoloshyn.universityschedule.repository.DepartmentRepository;
 import jakarta.persistence.EntityNotFoundException;
+import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.security.access.annotation.Secured;
@@ -14,19 +15,12 @@ import org.springframework.transaction.annotation.Transactional;
 
 @Service
 @Transactional(readOnly = true)
+@RequiredArgsConstructor
 public class DepartmentService {
 
     private final DepartmentRepository departmentRepository;
     private final DepartmentMapper departmentMapper;
     private final AuditLogService auditLogService;
-
-    public DepartmentService(DepartmentRepository departmentRepository,
-                             DepartmentMapper departmentMapper,
-                             AuditLogService auditLogService) {
-        this.departmentRepository = departmentRepository;
-        this.departmentMapper = departmentMapper;
-        this.auditLogService = auditLogService;
-    }
 
     public Department findById(Long id) {
         return departmentRepository.findById(id)
