@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<div th:replace="~{fragments/head :: head('Rooms')}"></div>
+<body class="rooms-page">
+
+<div th:replace="~{fragments/header :: siteHeader('Rooms')}"></div>
+<div th:replace="~{fragments/my-page-btn :: my-page-btn}"></div>
+<div th:replace="~{fragments/sidebar :: sidebar}"></div>
+
+<div class="container">
+    <h2>All Room</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Number</th>
+            <th>Name</th>
+            <th>Room Description</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="room : ${rooms}">
+            <td th:text="${room.id}">1</td>
+            <td th:text="${room.roomNumber}">Number</td>
+            <td th:text="${room.roomName}">Room Name</td>
+            <td th:text="${room.roomDescription}">Description</td>
+        </tr>
+        <tr th:if="${#lists.isEmpty(rooms)}">
+            <td colspan="4">No rooms found.</td>
+        </tr>
+        </tbody>
+    </table>
+
+</div>
+
+<div th:replace="~{fragments/pagination :: pagination(
+                   page=${page},
+                   baseUrl='/rooms')}">
+</div>
+
+</body>
+</html>
